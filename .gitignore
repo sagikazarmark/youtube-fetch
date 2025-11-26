@@ -1,0 +1,8 @@
+dist/
+node_modules/
+
+# Devenv
+.devenv*
+.direnv/
+devenv.local.nix
+.pre-commit-config.yaml
